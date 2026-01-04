@@ -1,0 +1,12 @@
+{
+  "version": "1.1.0",
+  "downloadUrl": "https://github.com/YOUR_GITHUB_USERNAME/attendmaster-app/releases/download/v1.1.0/attendmaster.apk",
+  "changelog": [
+    "Added auto-update feature",
+    "Fixed calendar display issues",
+    "Improved mobile performance",
+    "Bug fixes and improvements"
+  ],
+  "releaseDate": "2024-01-20",
+  "minRequiredVersion": "1.0.0"
+}
